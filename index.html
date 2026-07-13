@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Rock Paper Scissors
+    </title>
+    <link rel="stylesheet" href="rps.css">
+  </head>
+
+  <body>
+    <div class="container">
+      <p class="title">Rock Paper Scissors</p>
+      <button class="move-button js-rock">
+        <img class="move-icon" src="images/rock-emoji.png">
+      </button>
+
+      <button class="move-button js-paper">
+      <img class="move-icon" src="images/paper-emoji.png">
+      </button>
+
+      <button class="move-button js-scissors">
+      <img class="move-icon" src="images/scissors-emoji.png">
+      </button>
+
+      <p class="js-result"></p>
+
+      <p class="js-moves"></p>
+
+      <p class="js-score"></p>
+
+      <button onclick="
+      score.wins = 0;
+      score.losses = 0;
+      score.ties = 0;
+      localStorage.removeItem('score');
+      updateScore();
+      " class="reset-button">Reset Score</button>
+
+      <button class="autoplay" onclick="
+        autoplay();
+      ">Auto Play</button>
+
+        <p>💡 Tip: You can also play using your keyboard! Press R for Rock, P for Paper, and S for Scissors.</p>
+
+    </div>
+
+
+    <script
+     src="rps.js">
+    </script>
+  </body>
+</html>
