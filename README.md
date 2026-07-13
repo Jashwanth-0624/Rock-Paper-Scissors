@@ -6,7 +6,7 @@ Thank you for stopping by! This project is an interactive Rock Paper Scissors ga
 
 I developed this project to strengthen my understanding of JavaScript fundamentals while building an engaging browser-based game. Throughout this project, I practiced DOM manipulation, event-driven programming, Local Storage, keyboard events, timers, and clean JavaScript logic.
 
-👉 **Live Demo:** https://jashwanth-0624.github.io/Rock-Paper-Scissors/
+👉 **Live Demo:** https://rock-paper-scissors-wine-five.vercel.app/
 
 ---
 
